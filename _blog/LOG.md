@@ -11,3 +11,4 @@ The number of rows decides general vs regional (even → section B, odd → sect
 | 4 | 2026-12-07 | Московская область | /blog/soglasovanie-ago-v-moskovskoy-oblasti/ | согласование АГО в Московской области | live |
 | 5 | 2026-12-10 | — | /blog/sostav-alboma-agr-i-ago/ | состав альбома АГР и АГО | live |
 | 6 | 2026-12-14 | Санкт-Петербург | /blog/soglasovanie-ago-v-sankt-peterburge/ | согласование АГО в Санкт-Петербурге | live |
+| 7 | 2026-12-17 | — | /blog/tep-v-albome-agr/ | ТЭП в альбоме АГР | not live |
