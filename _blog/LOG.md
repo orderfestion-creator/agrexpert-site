@@ -12,4 +12,4 @@ The number of rows decides general vs regional (even → section B, odd → sect
 | 5 | 2026-12-10 | — | /blog/sostav-alboma-agr-i-ago/ | состав альбома АГР и АГО | live |
 | 6 | 2026-12-14 | Санкт-Петербург | /blog/soglasovanie-ago-v-sankt-peterburge/ | согласование АГО в Санкт-Петербурге | live |
 | 7 | 2026-12-17 | — | /blog/tep-v-albome-agr/ | ТЭП в альбоме АГР | live |
-| 8 | 2026-12-21 | Регионы России | /blog/ago-po-state-40-1-grk-rf/ | АГО по статье 40.1 ГрК РФ | not live |
+| 8 | 2026-12-21 | Регионы России | /blog/ago-po-state-40-1-grk-rf/ | АГО по статье 40.1 ГрК РФ | live |
