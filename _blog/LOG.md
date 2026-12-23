@@ -13,3 +13,7 @@ The number of rows decides general vs regional (even → section B, odd → sect
 | 6 | 2026-12-14 | Санкт-Петербург | /blog/soglasovanie-ago-v-sankt-peterburge/ | согласование АГО в Санкт-Петербурге | live |
 | 7 | 2026-12-17 | — | /blog/tep-v-albome-agr/ | ТЭП в альбоме АГР | live |
 | 8 | 2026-12-21 | Регионы России | /blog/ago-po-state-40-1-grk-rf/ | АГО по статье 40.1 ГрК РФ | live |
+| 9 | 2026-12-24 | — | /blog/arhitekturnaya-podsvetka-v-albome-ago/ | подсветка в альбоме АГО | live |
+| 10 | 2026-12-24 | — | /blog/ago-skladskogo-kompleksa/ | АГО складского комплекса | live |
+
+Note 2026-12-24: rows 9–10 are both general (section B) by the owner's one-off request for two articles at once; C5 skipped this time because the text of 1423-ПП appendix 1 could not be opened for verification. Next run: row 11 → section C (C5).
