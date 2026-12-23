@@ -417,6 +417,31 @@ def wire_home():
     return False
 
 
+def wire_home_blog(posts, n=4):
+    """Home-page block with the latest articles, between <!--home-blog--> markers, before the FAQ section."""
+    path = os.path.join(ROOT, "index.html")
+    s = open(path, encoding="utf-8").read()
+    o = s
+    s = re.sub(r"\n?<!--home-blog-->.*?<!--/home-blog-->\n?", "\n", s, flags=re.S)
+    latest = sorted(posts, key=lambda p: p["date"], reverse=True)[:n]
+    if latest:
+        items = "".join(
+            f'<a href="{url_of(p["slug"])}" style="display:grid;gap:8px;padding:20px;background:var(--sheet);border:1px solid var(--line);border-radius:12px;color:inherit;text-decoration:none">'
+            f'<span class="eyebrow">{human_date(p["date"])}</span><b style="font-size:1.05rem;line-height:1.3">{esc(strip_tags(p["h1"]))}</b>'
+            f'<span style="color:var(--muted)">{esc(p["description"])}</span></a>' for p in latest)
+        block = ('<!--home-blog-->\n<section id="articles" aria-labelledby="ar-h" style="padding-top:0"><div class="wrap">'
+                 '<div class="sec-head"><p class="eyebrow">Блог</p><h2 id="ar-h">Свежие разборы АГР и АГО</h2></div>'
+                 f'<div style="display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">{items}</div>'
+                 '<p style="margin-top:20px"><a href="/blog/">Все статьи блога →</a></p></div></section>\n<!--/home-blog-->\n')
+        i = s.find('<section id="faq"')
+        if i >= 0:
+            s = s[:i] + block + s[i:]
+    if s != o:
+        open(path, "w", encoding="utf-8").write(s)
+        return True
+    return False
+
+
 def write_sitemap(posts, services=()):
     path = os.path.join(ROOT, "sitemap.xml")
     s = open(path, encoding="utf-8").read()
@@ -521,6 +546,7 @@ def check(posts):
 def main():
     wired = wire_home()
     posts = load_posts()
+    wired = wire_home_blog(posts) or wired
     services = load_services()
     for sv in services:
         write(os.path.join(ROOT, "services", sv["slug"], "index.html"), render_service(sv, services, posts))

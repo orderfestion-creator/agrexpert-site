@@ -12,7 +12,7 @@ AGREXPERT is a separate brand. Never mention, link to or copy from itzbpla.ru, a
 2. `python3 _blog/build.py --check` builds `/blog/`, `/blog/<slug>/`, `/blog/rss.xml`, adds blog URLs to `sitemap.xml` and the «Блог» link on the home page. It must print `check OK`.
 3. Commit everything and push to `main`. GitHub Actions (`.github/workflows/deploy.yml`) rebuilds, validates and uploads to Sprinthost over FTP.
 4. `send.php` and `private/` (Telegram bot token, saved leads) exist only on the server. Never create, commit or upload them.
-5. Do not edit generated `blog/` pages by hand. Do not change `index.html`, `privacy/`, `consent/` except what build.py does.
+5. Do not edit generated `blog/` pages by hand. Do not change `index.html`, `privacy/`, `consent/` except what build.py does (it also keeps the home-page block of the 4 latest articles between `<!--home-blog-->` markers).
 
 ## Steps for a run
 1. Read `_blog/KEYWORDS.md` and `_blog/LOG.md`. Even number of rows → first `todo` in section B; odd → first `todo` in section C. Never write about section A phrases.
