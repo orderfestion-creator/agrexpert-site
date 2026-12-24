@@ -27,7 +27,7 @@ AGREXPERT is a separate brand. Never mention, link to or copy from itzbpla.ru, a
 6. **Self-review before publishing.** Re-read as a sceptical ГИП and as a reviewer of the commission:
    - Every regulatory statement (resolution number and date, which body reviews, composition of materials, review period, who may apply, exceptions, validity term): verified in an official source during THIS run, and that source is in META "sources" and/or linked in the text. Not verified → remove it or say «зависит от объекта и территории — проверяем для вашего случая». Never state fees, penalties or deadlines from memory.
    - Changes in law: if a rule changed recently (e.g. 284-ПП → 1423-ПП, Москомархитектура → ДГП), state which rule applies to which applications, as the official source says.
-   - AGREXPERT's own terms, prices and deadlines: only exactly as on the site (`index.html`) and with a link to it. The site currently publishes no prices — do not invent any. If two places on the site disagree, quote neither.
+   - AGREXPERT's own terms, prices and deadlines: only exactly as on the site (`index.html`) and with a link to it. Prices are published at `/#prices` (since 24.12.2026): quote only those, with a link. If two places on the site disagree, quote neither.
    - No invented projects, clients, addresses, reviews, statistics, licences or people. The only real case material is in `_blog/PHOTOS.md`.
    - Same review for title, description, lead and FAQ answers (they appear in search and structured data).
    - Natural professional Russian, «вы», no keyword stuffing, no repeated phrases, no "в современном мире".
