@@ -3,11 +3,12 @@
 Source: the owner's list (`_blog/keywords-raw.txt`, 2026-10-27), reworked into one search intent per article.
 **One article per intent, never one article per phrase.** Search engines understand variants; near-duplicates compete with each other and look like scaled content.
 
-## Rotation (decided by the owner)
-Every SECOND article is regional. Count rows in `_blog/LOG.md`:
-- even (0, 2, 4 …) → first `todo` topic in **section B (general)**;
-- odd (1, 3, 5 …) → first `todo` topic in **section C (regional)**. Section C is already ordered so regions go round: Москва → Московская область → Санкт-Петербург → другие регионы.
-If the needed section has no `todo` left, take the other section.
+## Rotation (decided by the owner, updated 24.12.2026)
+Professional and general-reader articles take turns. Count rows in `_blog/LOG.md`:
+- even → first `todo` in **section D (ordinary people)**;
+- odd → a professional article: remainder of rows / 4 is 1 → **section C (regional)**, remainder 3 → **section B (general)**.
+Section C is already ordered so regions go round: Москва → Московская область → Санкт-Петербург → другие регионы.
+If the needed professional section has no `todo` left, take the other one. If D is empty, take a professional topic and say so in the report.
 After publishing set the status to `done YYYY-MM-DD /blog/<slug>/`. If a topic turns out too close to a published one, set `merged into <slug>` and take the next.
 
 ## Outdated terms people still search
@@ -69,3 +70,17 @@ Not topics at all: «подбор подрядчика на разработку
 
 Cities of Moscow Oblast (Красногорск, Одинцово, Мытищи, Химки) are NOT separate articles — the procedure is regional, the same for all. Mention them only where it is naturally true.
 When C runs out, ask the owner (in the run report) which regions to add next — never invent region clones.
+
+## D. For ordinary people
+Check the wording people really use in search first; adjust the phrase if needed. One question per article.
+
+| # | Primary phrase | Angle | Service target | Status |
+|---|---|---|---|---|
+| D1 | кондиционер на фасаде | whose consent is needed | /services/ago-regions/ | done 2026-12-24 /blog/kondicioner-na-fasade/ |
+| D2 | рендер и реальность новостройка | advertising picture vs approved documents | /services/agr-moscow/ | done 2026-12-24 /blog/render-i-realnost-novostroyki/ |
+| D3 | вывеска на фасаде магазина | small shop owner: whom to ask, what usually goes wrong | /services/ago-regions/ | todo |
+| D4 | остекление балкона и фасад дома | when glazing changes the look of the building | /services/ago-regions/ | todo |
+| D5 | кто выбирает цвет фасада при капремонте | residents, meeting, colour passport | /services/ago-regions/ | todo |
+| D6 | какой фасад лучше стареет | brick, tile, plaster, panels after years of weather | /services/agr-moscow/ | todo |
+| D7 | почему новостройки похожи друг на друга | how the look of a building is decided | /services/agr-moscow/ | todo |
+| D8 | что построят рядом с домом | how a neighbour can find out: public sources | /services/ago-mo/ | todo |

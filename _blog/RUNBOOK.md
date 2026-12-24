@@ -1,8 +1,10 @@
 # AGREXPERT blog — runbook for each scheduled run
 
 Site: https://agrexpert.ru — AGREXPERT, центр градостроительной экспертизы и согласований: разработка и согласование АГР в Москве (ДГП), АГО в Московской области, Санкт-Петербурге и регионах, 3D-модели НПМ/ВПМ и ЦИМ в IFC, аудит альбомов и снятие замечаний.
-Readers: ГИПы, ГАПы, архитекторы, девелоперы и технические заказчики with a real object. Write for professionals: precise, no beginner filler.
-Blog: https://agrexpert.ru/blog/ — Russian only. Two articles a week (Mon, Thu). Every second article is regional (see `_blog/KEYWORDS.md`).
+Readers alternate (owner's decision, 24.12.2026): one article for professionals, one for ordinary people.
+- Professional article (sections B and C): ГИПы, ГАПы, архитекторы, девелоперы и технические заказчики with a real object. Precise, no beginner filler.
+- Article for ordinary people (section D): flat owners, buyers, shop owners, neighbours. Everyday question, plain words, every term explained at once, short sentences, light dry humour where it fits, concrete checklists. Models: `kondicioner-na-fasade`, `render-i-realnost-novostroyki`. Facts are verified just as strictly. Never invent our own experience, quotes or cases.
+Blog: https://agrexpert.ru/blog/ — Russian only. Two articles a week (Mon, Thu). The section for each run is set by the rotation in `_blog/KEYWORDS.md`.
 The owner chose to publish immediately (no manual approval step). That makes the self-review in step 6 mandatory.
 
 AGREXPERT is a separate brand. Never mention, link to or copy from itzbpla.ru, architeam.me, varimo.me, leustech.me.
@@ -15,7 +17,7 @@ AGREXPERT is a separate brand. Never mention, link to or copy from itzbpla.ru, a
 5. Do not edit generated `blog/` pages by hand. Do not change `index.html`, `privacy/`, `consent/` except what build.py does (it also keeps the home-page block of the 4 latest articles between `<!--home-blog-->` markers).
 
 ## Steps for a run
-1. Read `_blog/KEYWORDS.md` and `_blog/LOG.md`. Even number of rows → first `todo` in section B; odd → first `todo` in section C. Never write about section A phrases.
+1. Read `_blog/KEYWORDS.md` and `_blog/LOG.md`. Choose the section by the rotation at the top of KEYWORDS.md. Never write about section A phrases.
 2. Read `index.html` and the topic's service page in `_blog/services/` so the article agrees with what the site says. If the site and an official source disagree, follow the official source in the article, and say so in the run report so the owner can fix the site.
 3. Research with WebSearch / WebFetch:
    - **Official sources first**: mos.ru (ДГП), the text of the Moscow/regional resolution in its current wording (pravo.gov.ru, mos.ru/authority, docs of mosreg.ru, gov.spb.ru / kga.gov.spb.ru, consultant.ru or garant.ru for the current редакция), ГрК РФ ст. 40.1, ПП РФ № 857.

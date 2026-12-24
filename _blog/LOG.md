@@ -1,7 +1,7 @@
 # AGREXPERT blog log
 
 One row per article, newest last. Status: "live" once the deploy succeeded, otherwise "not live".
-The number of rows decides general vs regional (even → section B, odd → section C, see KEYWORDS.md).
+The number of rows decides the section of the next article: see Rotation in KEYWORDS.md.
 
 | # | Date | Region | URL | Main keyword | Status |
 |---|------|--------|-----|--------------|--------|
@@ -23,4 +23,4 @@ Note 2026-12-24: rows 9–10 are both general (section B) by the owner's one-off
 
 Note 2026-12-24 (run 3): row 11 is general (B6) per the even-row rule (10 rows). C5 skipped again: 1423-ПП appendix 1 (base.garant.ru) and mos.ru were not reachable for verification; C6 skipped: the current Mosoblarkhitektura exemption list (29РВ-494 as amended) could not be opened and the temporary 1500 m² measure expired 31.03.2026 with no verified extension. Next run (row 12, even) → B7 by rule; regional topics C5/C6 need the official texts.
 
-Note 2026-12-24 (rows 12–13): two one-off articles for general readers, requested by the owner; topics are outside KEYWORDS.md. Next run follows the usual rule.
+Note 2026-12-24 (rows 12–13): two one-off articles for general readers, requested by the owner; topics are outside KEYWORDS.md. Next run (13 rows) → professional, section C.
