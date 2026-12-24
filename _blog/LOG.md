@@ -15,5 +15,8 @@ The number of rows decides general vs regional (even → section B, odd → sect
 | 8 | 2026-12-21 | Регионы России | /blog/ago-po-state-40-1-grk-rf/ | АГО по статье 40.1 ГрК РФ | live |
 | 9 | 2026-12-24 | — | /blog/arhitekturnaya-podsvetka-v-albome-ago/ | подсветка в альбоме АГО | live |
 | 10 | 2026-12-24 | — | /blog/ago-skladskogo-kompleksa/ | АГО складского комплекса | live |
+| 11 | 2026-12-24 | — | /blog/blagoustroystvo-i-maf-v-albome-ago/ | благоустройство и МАФ в альбоме АГО | not live |
 
 Note 2026-12-24: rows 9–10 are both general (section B) by the owner's one-off request for two articles at once; C5 skipped this time because the text of 1423-ПП appendix 1 could not be opened for verification. Next run: row 11 → section C (C5).
+
+Note 2026-12-24 (run 3): row 11 is general (B6) per the even-row rule (10 rows). C5 skipped again: 1423-ПП appendix 1 (base.garant.ru) and mos.ru were not reachable for verification; C6 skipped: the current Mosoblarkhitektura exemption list (29РВ-494 as amended) could not be opened and the temporary 1500 m² measure expired 31.03.2026 with no verified extension. Next run (row 12, even) → B7 by rule; regional topics C5/C6 need the official texts.
