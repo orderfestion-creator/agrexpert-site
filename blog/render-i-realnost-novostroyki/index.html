@@ -1,0 +1,155 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Рендер и реальность: почему новостройка не как на картинке | AGREXPERT</title><meta name="description" content="Почему новостройка отличается от рендера, что из картинки застройщик согласовал с городом, что проверить до покупки квартиры и о чём спросить менеджера."><link rel="canonical" href="https://agrexpert.ru/blog/render-i-realnost-novostroyki/"><meta name="robots" content="index,follow,max-image-preview:large"><link rel="alternate" type="application/rss+xml" title="Блог AGREXPERT" href="https://agrexpert.ru/blog/rss.xml"><meta property="og:type" content="article"><meta property="og:site_name" content="AGREXPERT"><meta property="og:locale" content="ru_RU"><meta property="og:title" content="Рендер и реальность: почему новостройка не как на картинке | AGREXPERT"><meta property="og:description" content="Почему новостройка отличается от рендера, что из картинки застройщик согласовал с городом, что проверить до покупки квартиры и о чём спросить менеджера."><meta property="og:url" content="https://agrexpert.ru/blog/render-i-realnost-novostroyki/"><meta property="og:image" content="https://agrexpert.ru/img/agr-v3-terracotta.webp"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geologica:wght@400;500;600;700&family=Golos+Text:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"><style>
+:root{--paper:#E9ECE6;--sheet:#F6F7F3;--ink:#16202A;--muted:#56626C;--line:#C6CCC3;--grid:rgba(22,32,42,.055);
+--accent:#2C6A5B;--accent-ink:#F6F7F3;--red:#B5432E;--ok-soft:rgba(44,106,91,.10);
+--f-display:"Geologica","Golos Text",system-ui,sans-serif;--f-body:"Golos Text",system-ui,-apple-system,"Segoe UI",sans-serif;
+--f-mono:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;--wrap:1200px;--r:3px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#11161B;--sheet:#182027;--ink:#E4E9E3;--muted:#98A3AC;--line:#2C3741;--grid:rgba(228,233,227,.045);--accent:#6BB49F;--accent-ink:#0E1A16;--red:#E37A63;--ok-soft:rgba(107,180,159,.12);color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#11161B;--sheet:#182027;--ink:#E4E9E3;--muted:#98A3AC;--line:#2C3741;--grid:rgba(228,233,227,.045);--accent:#6BB49F;--accent-ink:#0E1A16;--red:#E37A63;--ok-soft:rgba(107,180,159,.12);color-scheme:dark}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 var(--f-body);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+h1,h2,h3{font-family:var(--f-display);font-weight:600;line-height:1.15;letter-spacing:-.015em;text-wrap:balance;margin:0}
+.wrap{max-width:var(--wrap);margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:500 1rem/1 var(--f-body);padding:15px 22px;border-radius:var(--r);text-decoration:none;border:1.5px solid var(--ink);cursor:pointer}
+.btn-primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn-ghost{background:transparent;color:var(--ink)}
+.btn-ghost:hover{background:var(--ink);color:var(--paper)}
+.btn svg{width:16px;height:16px}
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 1.0625rem/1 var(--f-display);letter-spacing:.06em}
+.logo-mark{width:28px;height:28px}
+.nav{display:flex;gap:26px;font-size:.9375rem}
+.nav a{text-decoration:none;color:var(--muted)}
+.nav a:hover,.nav a[aria-current]{color:var(--ink)}
+.top .btn{padding:11px 16px;font-size:.9375rem}
+@media (max-width:900px){.nav{display:none}}
+@media (max-width:480px){.top .btn span{display:none}}
+.crumbs{font:400 .8125rem/1.4 var(--f-mono);color:var(--muted);padding-top:20px}
+.crumbs ol{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0}
+.crumbs li+li::before{content:"/";margin-right:6px}
+.crumbs a{text-decoration:none}
+.b-hero{padding:28px 0 36px;border-bottom:1px solid var(--line);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px}
+.b-hero h1{font-size:clamp(1.875rem,4.4vw,3.125rem);font-weight:700;letter-spacing:-.025em;max-width:24ch;margin:10px 0 14px}
+.eyebrow{font:500 .8125rem/1.3 var(--f-mono);text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}
+.lead{color:var(--muted);font-size:1.1875rem;max-width:62ch;margin:0}
+.b-meta{font:400 .8125rem/1.4 var(--f-mono);color:var(--muted);margin:16px 0 0}
+.b-grid{display:grid;gap:36px;padding-block:40px 56px}
+@media (min-width:980px){.b-grid{grid-template-columns:minmax(0,1fr) 320px;gap:56px}}
+.b-body{min-width:0;max-width:72ch}
+.b-body h2{font-size:clamp(1.5rem,2.6vw,1.875rem);margin:1.6em 0 .55em}
+.b-body h2:first-child{margin-top:0}
+.b-body h3{font-size:1.1875rem;margin:1.3em 0 .45em}
+.b-body p{margin:0 0 1em}
+.b-body ul,.b-body ol{padding-left:1.25em;margin:0 0 1.1em;display:grid;gap:6px}
+.b-body li::marker{color:var(--accent)}
+.b-body a{color:var(--accent)}
+.table-wrap{overflow-x:auto;margin:6px 0 22px;border:1px solid var(--line);border-radius:var(--r);background:var(--sheet)}
+.table-wrap table{border-collapse:collapse;width:100%;font-size:.9375rem}
+.table-wrap th,.table-wrap td{padding:10px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.table-wrap th{font-weight:600;background:var(--ok-soft)}
+.table-wrap tr:last-child td{border-bottom:0}
+.blog-note{border-left:3px solid var(--red);background:var(--sheet);padding:14px 18px;margin:6px 0 22px}
+.blog-note p{margin:0}
+.b-body figure{margin:8px 0 24px;border:1px solid var(--line);background:var(--sheet)}
+.b-body figure img{display:block;width:100%;height:auto}
+.b-body figcaption{font:400 .8125rem/1.4 var(--f-mono);color:var(--muted);padding:10px 14px}
+.b-aside{display:grid;gap:16px;align-content:start}
+@media (min-width:980px){.b-aside{position:sticky;top:88px}}
+.card{background:var(--sheet);border:1px solid var(--line);border-radius:var(--r);padding:22px;display:grid;gap:12px}
+.card h3{font-size:1.25rem}
+.card p{margin:0;color:var(--muted);font-size:.9375rem}
+.card .btn{width:100%}
+.card dl{margin:0;display:grid;gap:6px;font-size:.9375rem}
+.card dt{font:500 .71875rem/1.2 var(--f-mono);text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}
+.card dd{margin:0 0 6px}
+.card dd a{color:var(--accent)}
+.sec{padding:8px 0 56px}
+.sec h2{font-size:clamp(1.5rem,2.6vw,1.875rem);margin:0 0 20px}
+.faq details{border-top:1px solid var(--line);padding:14px 0}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;font:600 1.0625rem/1.4 var(--f-display)}
+.faq details p{margin:10px 0 0;max-width:72ch;color:var(--muted)}
+.b-src{font-size:.875rem;color:var(--muted);border-top:1px solid var(--line);padding-top:16px;margin-top:28px}
+.b-src ul{display:block;padding-left:1.1em;margin:6px 0 0}
+.b-src a{color:var(--accent);overflow-wrap:anywhere}
+.cards{display:grid;gap:18px}
+@media (min-width:700px){.cards{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1050px){.cards{grid-template-columns:repeat(3,1fr)}}
+.post{display:grid;gap:8px;align-content:start;text-decoration:none;background:var(--sheet);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.post:hover{border-color:var(--accent)}
+.post .d{font:400 .78rem/1.3 var(--f-mono);color:var(--muted)}
+.post b{font:600 1.1875rem/1.25 var(--f-display)}
+.post span{color:var(--muted);font-size:.9375rem}
+.post em{font-style:normal;font-weight:500;color:var(--accent)}
+.tag{display:inline-block;font:500 .72rem/1 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--line);padding:5px 8px;color:var(--muted);justify-self:start}
+footer{background:var(--ink);color:color-mix(in srgb,var(--paper) 55%,transparent);padding-block:24px;font-size:.8125rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer a{color:inherit}
+footer .f-links{display:flex;flex-wrap:wrap;gap:8px 18px}
+.cookie{position:fixed;z-index:30;left:max(16px,env(safe-area-inset-left,0px));right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));max-width:620px;margin-inline:auto;background:var(--sheet);color:var(--ink);border:1.5px solid var(--ink);padding:16px 18px;display:grid;gap:12px;font-size:.875rem;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.cookie a{color:var(--accent)}
+.cookie-btns{display:flex;flex-wrap:wrap;gap:8px}
+.cookie .btn{padding:10px 14px;font-size:.875rem}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0}
+.chips a{display:inline-block;padding:9px 14px;border:1px solid var(--line);background:var(--sheet);text-decoration:none;font-size:.9375rem;border-radius:var(--r)}
+.chips a:hover{border-color:var(--accent)}
+.b-body ol.steps{counter-reset:st;list-style:none;padding:0;gap:14px}
+.b-body ol.steps>li{counter-increment:st;position:relative;padding-left:46px}
+.b-body ol.steps>li::before{content:counter(st,decimal-leading-zero);position:absolute;left:0;top:1px;font:500 .8125rem/1.6 var(--f-mono);color:var(--accent);border:1px solid var(--line);padding:0 6px;background:var(--sheet)}
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://agrexpert.ru/#org", "name": "AGREXPERT", "url": "https://agrexpert.ru/", "email": "order@agrexpert.ru"}, {"@type": "BlogPosting", "headline": "Рендер и реальность: почему новостройка выглядит не как на картинке", "description": "Почему новостройка отличается от рендера, что из картинки застройщик согласовал с городом, что проверить до покупки квартиры и о чём спросить менеджера.", "datePublished": "2026-12-24", "dateModified": "2026-12-24", "inLanguage": "ru", "mainEntityOfPage": "https://agrexpert.ru/blog/render-i-realnost-novostroyki/", "author": {"@id": "https://agrexpert.ru/#org"}, "publisher": {"@id": "https://agrexpert.ru/#org"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://agrexpert.ru/"}, {"@type": "ListItem", "position": 2, "name": "Блог", "item": "https://agrexpert.ru/blog/"}, {"@type": "ListItem", "position": 3, "name": "Рендер и реальность: почему новостройка выглядит не как на картинке", "item": "https://agrexpert.ru/blog/render-i-realnost-novostroyki/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Обязан ли застройщик построить дом точно как на рендере?", "acceptedAnswer": {"@type": "Answer", "text": "Рекламный рендер обычно сопровождают оговоркой, что это не оферта. Строить обязаны по проекту и проектной декларации. Поэтому сравнивать дом нужно с документами, а не с картинкой из рекламы."}}, {"@type": "Question", "name": "Где посмотреть документы на новостройку?", "acceptedAnswer": {"@type": "Answer", "text": "Проектную декларацию и разрешение на строительство застройщики публикуют на своём сайте в разделе «Документы». Попросите менеджера показать, где там фасады и отделка."}}, {"@type": "Question", "name": "Что такое свидетельство АГР?", "acceptedAnswer": {"@type": "Answer", "text": "Это московский документ об утверждении архитектурно-градостроительного решения: как здание выглядит, из чего отделано и как стоит в окружении. В Подмосковье, Петербурге и ряде регионов согласуют АГО, архитектурно-градостроительный облик."}}, {"@type": "Question", "name": "Можно ли потребовать компенсацию, если фасад другой?", "acceptedAnswer": {"@type": "Answer", "text": "Всё решают договор и документы проекта, общего ответа нет. Соберите рекламу, декларацию и фотографии и покажите юристу по долевому строительству."}}]}]}</script></head><body><header class="top"><div class="wrap"><a class="logo" href="/" aria-label="AGREXPERT — на главную"><svg class="logo-mark" viewBox="0 0 28 28" aria-hidden="true"><rect x="1" y="1" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M6 21 L14 7 L22 21 M9.5 15.5 H18.5" fill="none" stroke="var(--accent)" stroke-width="2"/></svg>AGREXPERT</a><nav class="nav" aria-label="Разделы"><a href="/#services">Услуги</a><a href="/#objects">Объекты</a><a href="/#process">Как работаем</a><a href="/blog/" aria-current="page">Блог</a><a href="/#contacts">Контакты</a></nav><a class="btn btn-primary" href="/#audit"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Аудит альбома</span></a></div></header><nav class="crumbs wrap" aria-label="Навигация"><ol><li><a href="/">Главная</a></li><li><a href="/blog/">Блог</a></li><li><span aria-current="page">Рендер и реальность: почему новостройка выглядит не как на картинке</span></li></ol></nav><main id="top"><section class="b-hero"><div class="wrap"><p class="eyebrow">Блог AGREXPERT</p><h1>Рендер и реальность: почему новостройка выглядит не как на картинке</h1><p class="lead">На картинке закат, взрослые клёны и ни одного кондиционера. Во дворе саженцы на палочках и панель другого оттенка. Рассказываем изнутри, где кончается реклама и начинается документ, который застройщик обязан держать в голове.</p><p class="b-meta"><time datetime="2026-12-24">24 декабря 2026</time> · AGREXPERT, центр градостроительной экспертизы и согласований</p></div></section><div class="wrap b-grid"><article class="b-body"><p><strong>Рендер и реальность</strong> расходятся почти всегда: новостройка на картинке снята в лучшую минуту лучшего дня, которого ещё не было. Но у многих домов есть и другая картинка, скучная и подробная. Её застройщик согласовал с городом, и на неё стоит смотреть, когда выбираете квартиру.</p>
+
+<h2>Две картинки одного дома</h2>
+<p>Первую рисуют для рекламы. Её задача — понравиться. Внизу мелко написано, что изображение носит информационный характер и офертой не является.</p>
+<p>Вторую рисуют для согласования. В Москве это архитектурно-градостроительное решение, АГР; в других местах — архитектурно-градостроительный облик, АГО. Там нет заката, зато есть развёртки фасадов, отметки высот и ведомость отделки: какой материал, какого цвета и где.</p>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>Рекламный рендер</th><th>Лист из альбома АГР</th></tr></thead>
+<tbody>
+<tr><td>Для кого</td><td>для покупателя</td><td>для комиссии</td></tr>
+<tr><td>Ракурс</td><td>самый выгодный, часто с высоты</td><td>с земли, рядом с соседними домами</td></tr>
+<tr><td>Деревья</td><td>взрослые</td><td>по плану благоустройства</td></tr>
+<tr><td>Цвет стены</td><td>как лёг свет</td><td>записан в ведомости отделки</td></tr>
+<tr><td>Соседняя стройка</td><td>обычно не показана</td><td>показано существующее окружение</td></tr>
+</tbody></table></div>
+<figure><img src="/img/agr-v3-terracotta.webp" width="1400" height="793" alt="Визуализация из альбома АГР: терракотовый кирпич, графитовый каркас и козырёк над входом" loading="lazy" decoding="async"><figcaption>Визуализация из нашего альбома. К ней приложены листы, где каждый материал назван и привязан к месту.</figcaption></figure>
+
+<h2>Что меняется чаще всего</h2>
+<ol>
+<li><strong>Оттенок и фактура.</strong> Образец на экране и панель на солнце — две разные вещи. Иногда материал просто сняли с производства и подобрали близкий.</li>
+<li><strong>Зелень.</strong> Клёну с рендера на вид лет тридцать. Во двор привезут молодой.</li>
+<li><strong>Вид из окна.</strong> На картинке поле, на генплане вторая очередь.</li>
+<li><strong>Мелочи на фасаде.</strong> Корзины для кондиционеров, решётки, водостоки, вывески. На рекламе их убирают первыми.</li>
+<li><strong>Первый этаж.</strong> Вместо кофейни со столиками открывается то, что открылось.</li>
+</ol>
+<p>Ничто из этого само по себе не обман. Но если вы платите именно за кирпич, большие окна или тихий двор, проверять надо документ.</p>
+
+<h2>Можно ли тихо переделать фасад по ходу стройки</h2>
+<p>Просто так — рискованно для самого застройщика. Построенный дом сверяют с утверждёнными материалами, и заметное отступление оборачивается новыми согласованиями. Московское постановление № 1423-ПП, действующее с 2026 года, прямо говорит о контроле за тем, как утверждённые решения воплощают. Поэтому большие изменения обычно оставляют след в документах: новую редакцию проекта или новое решение по облику.</p>
+<p>Соблазн при этом понятен: «Плитка подорожала, поставим похожую». Вопрос в том, похожую для бухгалтерии или для улицы. Второе надо доказывать.</p>
+
+<h2>Семь вопросов до покупки квартиры</h2>
+<ol>
+<li>Есть ли у дома утверждённый облик: свидетельство АГР или согласование АГО? Можно посмотреть листы фасадов?</li>
+<li>Из чего сделана наружная стена моей секции: кирпич, плитка, штукатурка, панель?</li>
+<li>Что построят перед моими окнами в следующих очередях?</li>
+<li>Где место для наружного блока кондиционера?</li>
+<li>Какие деревья и какой высоты посадят к сдаче?</li>
+<li>Где показать это же решение в проектной декларации?</li>
+<li>Менялся ли проект после начала продаж и что именно изменилось?</li>
+</ol>
+<div class="blog-note"><p>Простой приём: попросите менеджера прислать ответы письмом. По тому, на какие вопросы письмо не ответило, видно не меньше, чем по ответам.</p></div>
+
+<h2>Как проверить самому за один вечер</h2>
+<ul>
+<li>Откройте раздел «Документы» на сайте застройщика и найдите проектную декларацию.</li>
+<li>Сохраните рекламные картинки и страницы сайта с датой: через год их может не быть.</li>
+<li>Съездите к уже сданному дому той же компании. Это самый честный рендер.</li>
+<li>Посмотрите на объект в пасмурный день. Если нравится и так, всё хорошо.</li>
+</ul>
+
+<h2>Если дом уже построили, и он другой</h2>
+<p>Сравните не с рекламой, а с декларацией и договором, запишите расхождения и сфотографируйте. Дальше нужен юрист по долевому строительству: мы архитекторы и оценить судебную перспективу не можем.</p>
+<p>А если вы сами строите и хотите, чтобы дом доехал от картинки до улицы без потерь, начинать стоит с альбома, который можно построить. Мы делаем <a href="/services/agr-moscow/">АГР для Москвы</a> и заранее проверяем, не разойдутся ли листы между собой. Что в этот альбом входит, показали в статье <a href="/blog/sostav-alboma-agr-i-ago/">о составе альбома</a>, а из-за чего его возвращают — в разборе <a href="/blog/prichiny-otkaza-v-soglasovanii-agr/">причин отказа</a>.</p><div class="b-src">Официальные источники:<ul><li><a href="https://www.novostroy.ru/articles/complaints/a-na-kartinke-obeshchali-drugoe-pochemu-realnye-zhk-otlichayutsya-ot-renderov/" rel="noopener" target="_blank">Новострой.ру: почему реальные ЖК отличаются от рендеров</a></li><li><a href="https://www.osnmedia.ru/obshhestvo/rendery-i-realnost-chto-delat-esli-kuplennaya-kvartira-ne-sootvetstvuet-kartinke/" rel="noopener" target="_blank">Общественная служба новостей: рендеры и реальность, что делать покупателю</a></li><li><a href="https://www.garant.ru/hotlaw/moscow/2114561/" rel="noopener" target="_blank">Постановление Правительства Москвы от 22.05.2026 № 1423-ПП о согласовании архитектурно-градостроительных решений</a></li></ul></div></article><aside class="b-aside"><div class="card"><h3>Бесплатный аудит альбома за 24 часа</h3><p>Пришлите альбом АГР или АГО до подачи или вместе с замечаниями — вернём список рисков и что с ними делать.</p><a class="btn btn-primary" href="/#audit"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Отправить на аудит</span></a></div><div class="card"><h3>Написать эксперту</h3><dl><dt>E-mail</dt><dd><a href="mailto:order@agrexpert.ru">order@agrexpert.ru</a></dd><dt>Telegram</dt><dd><a href="https://t.me/archirider">@archirider</a></dd></dl><p>Просим обращаться письменно: письмо с материалами точно дойдёт до эксперта.</p></div></aside></div><section class="sec"><div class="wrap"><h2>Частые вопросы</h2><div class="faq"><details><summary>Обязан ли застройщик построить дом точно как на рендере?</summary><p>Рекламный рендер обычно сопровождают оговоркой, что это не оферта. Строить обязаны по проекту и проектной декларации. Поэтому сравнивать дом нужно с документами, а не с картинкой из рекламы.</p></details><details><summary>Где посмотреть документы на новостройку?</summary><p>Проектную декларацию и разрешение на строительство застройщики публикуют на своём сайте в разделе «Документы». Попросите менеджера показать, где там фасады и отделка.</p></details><details><summary>Что такое свидетельство АГР?</summary><p>Это московский документ об утверждении архитектурно-градостроительного решения: как здание выглядит, из чего отделано и как стоит в окружении. В Подмосковье, Петербурге и ряде регионов согласуют АГО, архитектурно-градостроительный облик.</p></details><details><summary>Можно ли потребовать компенсацию, если фасад другой?</summary><p>Всё решают договор и документы проекта, общего ответа нет. Соберите рекламу, декларацию и фотографии и покажите юристу по долевому строительству.</p></details></div></div></section><section class="sec"><div class="wrap"><h2>Читайте также</h2><div class="cards"><a class="post" href="/blog/kondicioner-na-fasade/"><span class="d">24 декабря 2026</span><b>Кондиционер на фасаде дома: кого спросить, прежде чем сверлить стену</b><span>Можно ли повесить кондиционер на фасаде многоквартирного дома: чьё согласие нужно, когда хватит своего балкона, что с памятниками и как избежать демонтажа.</span><em>Читать →</em></a><a class="post" href="/blog/blagoustroystvo-i-maf-v-albome-ago/"><span class="d">24 декабря 2026</span><b>Благоустройство и МАФ в альбоме АГО</b><span>Благоустройство и МАФ в альбоме АГО: где раздел живёт по правилам № 857, как показать покрытия, ограждения и малые архитектурные формы и почему альбом вернут.</span><em>Читать →</em></a><a class="post" href="/blog/arhitekturnaya-podsvetka-v-albome-ago/"><span class="d">24 декабря 2026</span><b>Архитектурно-художественная подсветка в альбоме АГО и АГР</b><span>Архитектурно-художественная подсветка в альбоме АГО и АГР: что требует Москва, как задают подсветку правила 857, какие листы готовить и где чаще ошибаются.</span><em>Читать →</em></a></div></div></section></main><footer><div class="wrap"><span>© 2026 AGREXPERT</span><span class="f-links"><a href="/blog/">Блог</a><a href="/privacy/">Политика обработки персональных данных</a><a href="/consent/">Согласие на обработку данных</a></span></div></footer><div class="cookie" id="cookie" hidden role="region" aria-label="Уведомление о cookies"><p>Мы используем cookies и сервис Яндекс Метрика, чтобы понимать, как работает сайт. Подробнее в <a href="/privacy/#cookies">Политике</a>.</p><div class="cookie-btns"><button class="btn btn-primary" type="button" id="ck-yes">Принять</button><button class="btn btn-ghost" type="button" id="ck-no">Только необходимые</button></div></div><script>(function(){var ID=113822254;function load(){(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window,document,"script","https://mc.yandex.ru/metrika/tag.js","ym");ym(ID,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:false});}var ck=null;try{ck=localStorage.getItem("ck")}catch(e){}var bar=document.getElementById("cookie");if(ck==="yes")load();else if(ck!=="no")bar.hidden=false;function set(v){try{localStorage.setItem("ck",v)}catch(e){}bar.hidden=true;if(v==="yes")load();}document.getElementById("ck-yes").addEventListener("click",function(){set("yes")});document.getElementById("ck-no").addEventListener("click",function(){set("no")});document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href^='/#audit'],a[href^='mailto:'],a[href^='https://t.me/']");if(a&&window.ym)ym(ID,"reachGoal",location.pathname.indexOf("/services/")===0?"service_cta":"blog_cta");});})();</script></body></html>
