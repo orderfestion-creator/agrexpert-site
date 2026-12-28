@@ -18,9 +18,12 @@ The number of rows decides the section of the next article: see Rotation in KEYW
 | 11 | 2026-12-24 | — | /blog/blagoustroystvo-i-maf-v-albome-ago/ | благоустройство и МАФ в альбоме АГО | live |
 | 12 | 2026-12-24 | — | /blog/kondicioner-na-fasade/ | кондиционер на фасаде | live |
 | 13 | 2026-12-24 | — | /blog/render-i-realnost-novostroyki/ | рендер и реальность новостройка | live |
+| 14 | 2026-12-28 | Москва | /blog/kogda-agr-v-moskve-ne-nuzhen/ | когда АГР в Москве не нужен | not live |
 
 Note 2026-12-24: rows 9–10 are both general (section B) by the owner's one-off request for two articles at once; C5 skipped this time because the text of 1423-ПП appendix 1 could not be opened for verification. Next run: row 11 → section C (C5).
 
 Note 2026-12-24 (run 3): row 11 is general (B6) per the even-row rule (10 rows). C5 skipped again: 1423-ПП appendix 1 (base.garant.ru) and mos.ru were not reachable for verification; C6 skipped: the current Mosoblarkhitektura exemption list (29РВ-494 as amended) could not be opened and the temporary 1500 m² measure expired 31.03.2026 with no verified extension. Next run (row 12, even) → B7 by rule; regional topics C5/C6 need the official texts.
 
 Note 2026-12-24 (rows 12–13): two one-off articles for general readers, requested by the owner; topics are outside KEYWORDS.md. Next run (13 rows) → professional, section C.
+
+Note 2026-12-28: row 14 is C5 (13 rows → odd, 13 mod 4 = 1 → section C). 1423-ПП (ред. 13.08.2026) verified from the mos.ru PDF. Site mismatch reported to the owner: /services/agr-moscow/ says exceptions depend on area, floors, purpose, magistral streets and ОКН zones; п. 1.7 of 1423-ПП names only ОКН/выявленные ОКН, ИЖС and reconstruction of load-bearing structures without change of appearance, and objects in ОКН zones are not exempt (п. 2.1.9). Next run (14 rows, even) → section D (D3).
