@@ -78,7 +78,7 @@ Check the wording people really use in search first; adjust the phrase if needed
 |---|---|---|---|---|
 | D1 | кондиционер на фасаде | whose consent is needed | /services/ago-regions/ | done 2026-12-24 /blog/kondicioner-na-fasade/ |
 | D2 | рендер и реальность новостройка | advertising picture vs approved documents | /services/agr-moscow/ | done 2026-12-24 /blog/render-i-realnost-novostroyki/ |
-| D3 | вывеска на фасаде магазина | small shop owner: whom to ask, what usually goes wrong | /services/ago-regions/ | todo |
+| D3 | вывеска на фасаде магазина | small shop owner: whom to ask, what usually goes wrong | /services/ago-regions/ | done 2026-12-31 /blog/vyveska-na-fasade-magazina/ |
 | D4 | остекление балкона и фасад дома | when glazing changes the look of the building | /services/ago-regions/ | todo |
 | D5 | кто выбирает цвет фасада при капремонте | residents, meeting, colour passport | /services/ago-regions/ | todo |
 | D6 | какой фасад лучше стареет | brick, tile, plaster, panels after years of weather | /services/agr-moscow/ | todo |
