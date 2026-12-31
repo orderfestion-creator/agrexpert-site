@@ -124,10 +124,12 @@ footer{background:var(--ink);color:color-mix(in srgb,var(--paper) 55%,transparen
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 footer a{color:inherit}
 footer .f-links{display:flex;flex-wrap:wrap;gap:8px 18px}
-.cookie{position:fixed;z-index:30;left:max(16px,env(safe-area-inset-left,0px));right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));max-width:620px;margin-inline:auto;background:var(--sheet);color:var(--ink);border:1.5px solid var(--ink);padding:16px 18px;display:grid;gap:12px;font-size:.875rem;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.cookie{position:fixed;z-index:30;left:max(10px,env(safe-area-inset-left,0px));right:max(10px,env(safe-area-inset-right,0px));bottom:calc(10px + env(safe-area-inset-bottom,0px));max-width:640px;margin-inline:auto;background:var(--sheet);color:var(--ink);border:1px solid var(--ink);padding:10px 12px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;font-size:.875rem;line-height:1.35;box-shadow:0 6px 20px rgba(0,0,0,.14)}
+.cookie[hidden]{display:none}
+.cookie p{margin:0;flex:1 1 240px}
 .cookie a{color:var(--accent)}
-.cookie-btns{display:flex;flex-wrap:wrap;gap:8px}
-.cookie .btn{padding:10px 14px;font-size:.875rem}
+.cookie-btns{display:flex;gap:8px;flex:0 1 auto}
+.cookie .btn{padding:9px 14px;font-size:.875rem;min-height:40px}
 .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
 .chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0}
 .chips a{display:inline-block;padding:9px 14px;border:1px solid var(--line);background:var(--sheet);text-decoration:none;font-size:.9375rem;border-radius:var(--r)}
@@ -151,9 +153,9 @@ def header(current="blog"):
 
 FOOTER = ('<footer><div class="wrap"><span>© 2026 AGREXPERT</span>'
           '<span class="f-links"><a href="/blog/">Блог</a><a href="/privacy/">Политика обработки персональных данных</a><a href="/consent/">Согласие на обработку данных</a></span></div></footer>'
-          '<div class="cookie" id="cookie" hidden role="region" aria-label="Уведомление о cookies"><p>Мы используем cookies и сервис Яндекс Метрика, чтобы понимать, как работает сайт. '
+          '<div class="cookie" id="cookie" hidden role="region" aria-label="Уведомление о cookies"><p>Cookies и Яндекс Метрика помогают нам улучшать сайт. '
           'Подробнее в <a href="/privacy/#cookies">Политике</a>.</p><div class="cookie-btns"><button class="btn btn-primary" type="button" id="ck-yes">Принять</button>'
-          '<button class="btn btn-ghost" type="button" id="ck-no">Только необходимые</button></div></div>'
+          '<button class="btn btn-ghost" type="button" id="ck-no">Отказаться</button></div></div>'
           '<script>(function(){var ID=' + str(METRIKA) + ';function load(){(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();'
           'k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window,document,"script","https://mc.yandex.ru/metrika/tag.js","ym");'
           'ym(ID,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:false});}'

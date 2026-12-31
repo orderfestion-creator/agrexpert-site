@@ -255,10 +255,12 @@ footer a{color:inherit}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .form-note a,.consent a{color:var(--accent)}
 footer .f-links{display:flex;flex-wrap:wrap;gap:8px 18px}
-.cookie{position:fixed;z-index:30;left:max(16px,env(safe-area-inset-left,0px));right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));max-width:620px;margin-inline:auto;background:var(--sheet);color:var(--ink);border:1.5px solid var(--ink);padding:16px 18px;display:grid;gap:12px;font-size:.875rem;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.cookie{position:fixed;z-index:30;left:max(10px,env(safe-area-inset-left,0px));right:max(10px,env(safe-area-inset-right,0px));bottom:calc(10px + env(safe-area-inset-bottom,0px));max-width:640px;margin-inline:auto;background:var(--sheet);color:var(--ink);border:1px solid var(--ink);padding:10px 12px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;font-size:.875rem;line-height:1.35;box-shadow:0 6px 20px rgba(0,0,0,.14)}
+.cookie[hidden]{display:none}
+.cookie p{margin:0;flex:1 1 240px}
 .cookie a{color:var(--accent)}
-.cookie-btns{display:flex;flex-wrap:wrap;gap:8px}
-.cookie .btn{padding:10px 14px;font-size:.875rem}
+.cookie-btns{display:flex;gap:8px;flex:0 1 auto}
+.cookie .btn{padding:9px 14px;font-size:.875rem;min-height:40px}
 
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
@@ -608,8 +610,8 @@ footer .f-links{display:flex;flex-wrap:wrap;gap:8px 18px}
 </footer>
 
 <div class="cookie" id="cookie" hidden role="region" aria-label="Уведомление о cookies">
-  <p>Мы используем cookies и сервис Яндекс Метрика, чтобы понимать, как работает сайт. Подробнее в <a href="/privacy/#cookies">Политике</a>.</p>
-  <div class="cookie-btns"><button class="btn btn-primary" type="button" id="ck-yes">Принять</button><button class="btn btn-ghost" type="button" id="ck-no">Только необходимые</button></div>
+  <p>Cookies и Яндекс Метрика помогают нам улучшать сайт. Подробнее в <a href="/privacy/#cookies">Политике</a>.</p>
+  <div class="cookie-btns"><button class="btn btn-primary" type="button" id="ck-yes">Принять</button><button class="btn btn-ghost" type="button" id="ck-no">Отказаться</button></div>
 </div>
 
 <script>
