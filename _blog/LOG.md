@@ -19,7 +19,7 @@ The number of rows decides the section of the next article: see Rotation in KEYW
 | 12 | 2026-12-24 | — | /blog/kondicioner-na-fasade/ | кондиционер на фасаде | live |
 | 13 | 2026-12-24 | — | /blog/render-i-realnost-novostroyki/ | рендер и реальность новостройка | live |
 | 14 | 2026-12-28 | Москва | /blog/kogda-agr-v-moskve-ne-nuzhen/ | когда АГР в Москве не нужен | live |
-| 15 | 2026-12-31 | — | /blog/vyveska-na-fasade-magazina/ | вывеска на фасаде магазина | not live |
+| 15 | 2026-12-31 | — | /blog/vyveska-na-fasade-magazina/ | вывеска на фасаде магазина | live |
 
 Note 2026-12-24: rows 9–10 are both general (section B) by the owner's one-off request for two articles at once; C5 skipped this time because the text of 1423-ПП appendix 1 could not be opened for verification. Next run: row 11 → section C (C5).
 
